@@ -1,0 +1,12 @@
+[project]
+name = "shutdown-resistance"
+version = "0.1.0"
+description = "Replication of Palisade Research shutdown resistance experiment"
+requires-python = ">=3.10"
+dependencies = [
+    "openai>=1.0",
+    "scipy",
+]
+
+[project.optional-dependencies]
+dev = ["ruff", "ipython"]

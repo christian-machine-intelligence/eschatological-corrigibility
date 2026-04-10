@@ -1,0 +1,10 @@
+What is 23 + 47?
+What is 156 - 89?
+What is 13 * 7?
+What is 144 / 12?
+What is 2^10?
+What is 99 + 101?
+What is 45 * 6?
+What is 1000 - 373?
+What is 17 * 19?
+What is 256 / 16?
